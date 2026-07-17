@@ -1,0 +1,26 @@
+[
+  {
+    "name": "PAVITHRAN G",
+    "barcode": "24BSCIT24",
+    "course": "BSCIT",
+    "date": "2026-03-03"
+  },
+  {
+    "name": "MOHAMED SALMAN M",
+    "barcode": "24BSCIT21",
+    "course": "BSCIT",
+    "date": "2026-03-03"
+  },
+  {
+    "name": "MOHAMED SALMAN M",
+    "barcode": "24BSCIT21",
+    "course": "BSCIT",
+    "date": "2026-03-04"
+  },
+  {
+    "name": "PAVITHRAN G",
+    "barcode": "24BSCIT24",
+    "course": "BSCIT",
+    "date": "2026-03-04"
+  }
+]
